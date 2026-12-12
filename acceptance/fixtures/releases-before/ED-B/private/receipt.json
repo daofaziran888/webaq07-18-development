@@ -1,0 +1,52 @@
+{
+  "edition": "ED-B",
+  "deployed": [
+    {
+      "path": "assets/app-Clef5Swj.css",
+      "bytes": 9938,
+      "sha256": "4138645e95de1746699f1809af82d27162a3c3df1fa66188d0c8c92eadb0da44"
+    },
+    {
+      "path": "assets/app-DDsXPRfh.js",
+      "bytes": 189070,
+      "sha256": "6b1a91b4cb3c0920138b177718842d2dc3353ba1e9cae3e63acfe8b93492f877"
+    },
+    {
+      "path": "assets/desk-DDY6u7uB.js",
+      "bytes": 731,
+      "sha256": "bce0f257919f4335674b10094a0b98fff7d0ee91684e3e837082fa251655643f"
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "bytes": 711,
+      "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
+    },
+    {
+      "path": "desk.html",
+      "bytes": 610,
+      "sha256": "8013b428c7d37cdc958fee84b430702c80e6bf6c14d9c95b9ce284155ba7ed77"
+    },
+    {
+      "path": "index.html",
+      "bytes": 551,
+      "sha256": "465838234cbad53b94f8f6a686ef552be8687da6b9b112bf1072911abb1870b3"
+    }
+  ],
+  "maps": [
+    {
+      "path": "assets/app-DDsXPRfh.js.map",
+      "bytes": 1008829,
+      "sha256": "3adb88db062feefbbe6589c7a387674c1124d7228808d6df1be668d9e317386c"
+    },
+    {
+      "path": "assets/desk-DDY6u7uB.js.map",
+      "bytes": 1941,
+      "sha256": "eb0022563de186a5d26e26edc4acc62ac9d02bba4ac3d5f228dbfb84c9158693"
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js.map",
+      "bytes": 115,
+      "sha256": "c9c3b703479907e6c487d5835bbbc82c9f623643700dfcc648ec158790947c76"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ticketId": "ERR-2026-001",
+  "refId": "PART-007",
+  "edition": "ED-B",
+  "location": {
+    "file": "assets/app-CNaSsnr5.js",
+    "line": 27,
+    "column": 1
+  },
+  "result": "错误印次的试修",
+  "crew": "甲维修班",
+  "slipId": "SLIP-ERR-2026-001-PART-007-ED-B",
+  "issuedAt": "2026-12-12T02:03:17.319Z",
+  "fingerprint": "f25aebb955b87da463e698bb7a0344508bf5cac33159be95c79e464366900346"
+}

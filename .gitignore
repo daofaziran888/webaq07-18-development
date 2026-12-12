@@ -96,6 +96,11 @@ desktop.ini
 # Local printing releases contain private debugging artifacts.
 /frontend/proof-releases/
 
+# Local diagnostic proof packages and offline repair slips are private.
+/frontend/diagnostic-packages/
+/frontend/repair-slips/
+/frontend/*.ledger.json
+
 # BEGIN LOCAL BUILD EXCLUSIONS
 **/.git/**
 **/.hg/**

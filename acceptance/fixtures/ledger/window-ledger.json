@@ -1,0 +1,17 @@
+{
+  "crews": [
+    "甲维修班",
+    "乙接班班"
+  ],
+  "receipts": [
+    {
+      "slipId": "SLIP-ERR-2026-001-PART-007-ED-A",
+      "ticketId": "ERR-2026-001",
+      "refId": "PART-007",
+      "edition": "ED-A",
+      "crew": "甲维修班",
+      "result": "甲处离线试修完成，绝缘件已更换",
+      "acceptedAt": "2026-12-12T02:03:26.054Z"
+    }
+  ]
+}

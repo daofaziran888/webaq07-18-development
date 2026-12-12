@@ -1,0 +1,65 @@
+{
+  "packageId": "PKG-ERR-2026-001-1797040942712",
+  "ticketId": "ERR-2026-001",
+  "school": "合成学校",
+  "createdAt": "2026-12-12T02:02:22.712Z",
+  "items": [
+    {
+      "itemId": "ERR-2026-001-1",
+      "ticketId": "ERR-2026-001",
+      "refId": "PART-007",
+      "edition": "ED-A",
+      "location": {
+        "file": "assets/app-CNaSsnr5.js",
+        "line": 27,
+        "column": 1
+      },
+      "status": "已定位",
+      "reason": null,
+      "script": {
+        "path": "files/ED-A/assets/app-CNaSsnr5.js",
+        "sha256": "6288f09fcf3f966aa099a3f34278cede0885edfcb0e5bf980bbf41201e37aba3"
+      },
+      "map": {
+        "path": "files/ED-A/assets/app-CNaSsnr5.js.map",
+        "sha256": "72a6f2b32d50d1a9359e29cf4c9b74a3f6dcf2728ee7e03e1568230c93e4e258"
+      },
+      "sourceTarget": {
+        "source": "../../src/proof/printing.ts",
+        "line": 23,
+        "column": 10
+      },
+      "receiptScriptSha256": "6288f09fcf3f966aa099a3f34278cede0885edfcb0e5bf980bbf41201e37aba3",
+      "receiptMapSha256": "72a6f2b32d50d1a9359e29cf4c9b74a3f6dcf2728ee7e03e1568230c93e4e258"
+    },
+    {
+      "itemId": "ERR-2026-001-2",
+      "ticketId": "ERR-2026-001",
+      "refId": "PART-008",
+      "edition": "ED-B",
+      "location": {
+        "file": "assets/app-DDsXPRfh.js",
+        "line": 27,
+        "column": 1
+      },
+      "status": "已定位",
+      "reason": null,
+      "script": {
+        "path": "files/ED-B/assets/app-DDsXPRfh.js",
+        "sha256": "6b1a91b4cb3c0920138b177718842d2dc3353ba1e9cae3e63acfe8b93492f877"
+      },
+      "map": {
+        "path": "files/ED-B/assets/app-DDsXPRfh.js.map",
+        "sha256": "3adb88db062feefbbe6589c7a387674c1124d7228808d6df1be668d9e317386c"
+      },
+      "sourceTarget": {
+        "source": "../../src/proof/printing.ts",
+        "line": 23,
+        "column": 10
+      },
+      "receiptScriptSha256": "6b1a91b4cb3c0920138b177718842d2dc3353ba1e9cae3e63acfe8b93492f877",
+      "receiptMapSha256": "3adb88db062feefbbe6589c7a387674c1124d7228808d6df1be668d9e317386c"
+    }
+  ],
+  "digest": "24021177bf4761702417a19a6e304abe967700a90f46fa05b171c8aaefe642e0"
+}

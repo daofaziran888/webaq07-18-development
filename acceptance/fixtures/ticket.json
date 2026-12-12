@@ -1,0 +1,10 @@
+{
+  "school": "合成学校",
+  "ticketId": "ERR-2026-001",
+  "items": [
+    { "refId": "PART-007", "edition": "ED-A", "note": "甲处",
+      "location": { "file": "assets/app-CNaSsnr5.js", "line": 27, "column": 1 } },
+    { "refId": "PART-008", "edition": "ED-B", "note": "乙处",
+      "location": { "file": "assets/app-DDsXPRfh.js", "line": 27, "column": 1 } }
+  ]
+}

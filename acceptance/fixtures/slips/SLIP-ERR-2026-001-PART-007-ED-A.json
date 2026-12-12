@@ -1,0 +1,15 @@
+{
+  "ticketId": "ERR-2026-001",
+  "refId": "PART-007",
+  "edition": "ED-A",
+  "location": {
+    "file": "assets/app-CNaSsnr5.js",
+    "line": 27,
+    "column": 1
+  },
+  "result": "甲处离线试修完成，绝缘件已更换",
+  "crew": "甲维修班",
+  "slipId": "SLIP-ERR-2026-001-PART-007-ED-A",
+  "issuedAt": "2026-12-12T02:03:17.229Z",
+  "fingerprint": "05888c8b13a8553677d6042c7ac56e35fb715cf89ad77ba1ab6993989eef93d5"
+}

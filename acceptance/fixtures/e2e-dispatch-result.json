@@ -1,0 +1,204 @@
+{
+  "d1": {
+    "dispatchId": "DSP-ERR-2026-001-1797041032948",
+    "ticketId": "ERR-2026-001",
+    "mode": "承接原班责任",
+    "originalCrew": "甲维修班",
+    "successorCrew": "乙接班班",
+    "items": [
+      {
+        "refId": "PART-007",
+        "edition": "ED-A",
+        "location": {
+          "file": "assets/app-CNaSsnr5.js",
+          "line": 27,
+          "column": 1
+        },
+        "kind": "试修复核",
+        "ownerCrew": "甲维修班",
+        "evidence": {
+          "packageId": "PKG-ERR-2026-001-1797040968595",
+          "itemId": "ERR-2026-001-1",
+          "sourceTarget": {
+            "source": "../../src/proof/printing.ts",
+            "line": 23,
+            "column": 10
+          }
+        },
+        "slipId": "SLIP-ERR-2026-001-PART-007-ED-A",
+        "segments": [
+          {
+            "segmentId": "SEG-ORIGINAL",
+            "label": "原复核范围",
+            "source": "原范围",
+            "status": "已核",
+            "result": "甲维修班提交原范围复核",
+            "crew": "甲维修班",
+            "submittedAt": "2026-12-12T02:03:52.948Z",
+            "prefills": [
+              {
+                "crew": "甲维修班",
+                "result": "甲原范围预填结果",
+                "at": "2026-12-12T02:03:52.948Z"
+              },
+              {
+                "crew": "乙接班班",
+                "result": "乙原范围预填结果",
+                "at": "2026-12-12T02:03:52.948Z"
+              }
+            ]
+          },
+          {
+            "segmentId": "SEG-EXTRA-1",
+            "label": "增补绝缘段复核",
+            "source": "增补",
+            "status": "已核",
+            "result": "甲维修班提交增补段复核",
+            "crew": "甲维修班",
+            "submittedAt": "2026-12-12T02:03:52.949Z",
+            "prefills": []
+          }
+        ],
+        "closed": true,
+        "closedAt": "2026-12-12T02:03:52.949Z"
+      },
+      {
+        "refId": "PART-008",
+        "edition": "ED-B",
+        "location": {
+          "file": "assets/app-DDsXPRfh.js",
+          "line": 27,
+          "column": 1
+        },
+        "kind": "维修",
+        "ownerCrew": "乙接班班",
+        "evidence": {
+          "packageId": "PKG-ERR-2026-001-1797040968595",
+          "itemId": "ERR-2026-001-2",
+          "sourceTarget": {
+            "source": "../../src/proof/printing.ts",
+            "line": 23,
+            "column": 10
+          }
+        },
+        "slipId": null,
+        "segments": [
+          {
+            "segmentId": "SEG-ORIGINAL",
+            "label": "原复核范围",
+            "source": "原范围",
+            "status": "已核",
+            "result": "乙接班班乙维修复核",
+            "crew": "乙接班班",
+            "submittedAt": "2026-12-12T02:03:52.949Z",
+            "prefills": []
+          }
+        ],
+        "closed": true,
+        "closedAt": "2026-12-12T02:03:52.949Z"
+      }
+    ],
+    "createdAt": "2026-12-12T02:03:52.948Z"
+  },
+  "d2": {
+    "dispatchId": "DSP-ERR-2026-001-1797041032949",
+    "ticketId": "ERR-2026-001",
+    "mode": "整案受领",
+    "originalCrew": "甲维修班",
+    "successorCrew": "乙接班班",
+    "items": [
+      {
+        "refId": "PART-007",
+        "edition": "ED-A",
+        "location": {
+          "file": "assets/app-CNaSsnr5.js",
+          "line": 27,
+          "column": 1
+        },
+        "kind": "试修复核",
+        "ownerCrew": "乙接班班",
+        "evidence": {
+          "packageId": "PKG-ERR-2026-001-1797040968595",
+          "itemId": "ERR-2026-001-1",
+          "sourceTarget": {
+            "source": "../../src/proof/printing.ts",
+            "line": 23,
+            "column": 10
+          }
+        },
+        "slipId": "SLIP-ERR-2026-001-PART-007-ED-A",
+        "segments": [
+          {
+            "segmentId": "SEG-ORIGINAL",
+            "label": "原复核范围",
+            "source": "原范围",
+            "status": "已核",
+            "result": "乙接班班提交原范围复核",
+            "crew": "乙接班班",
+            "submittedAt": "2026-12-12T02:03:52.949Z",
+            "prefills": [
+              {
+                "crew": "甲维修班",
+                "result": "甲原范围预填结果",
+                "at": "2026-12-12T02:03:52.949Z"
+              },
+              {
+                "crew": "乙接班班",
+                "result": "乙原范围预填结果",
+                "at": "2026-12-12T02:03:52.949Z"
+              }
+            ]
+          },
+          {
+            "segmentId": "SEG-EXTRA-1",
+            "label": "增补绝缘段复核",
+            "source": "增补",
+            "status": "已核",
+            "result": "乙接班班提交增补段复核",
+            "crew": "乙接班班",
+            "submittedAt": "2026-12-12T02:03:52.949Z",
+            "prefills": []
+          }
+        ],
+        "closed": true,
+        "closedAt": "2026-12-12T02:03:52.949Z"
+      },
+      {
+        "refId": "PART-008",
+        "edition": "ED-B",
+        "location": {
+          "file": "assets/app-DDsXPRfh.js",
+          "line": 27,
+          "column": 1
+        },
+        "kind": "维修",
+        "ownerCrew": "乙接班班",
+        "evidence": {
+          "packageId": "PKG-ERR-2026-001-1797040968595",
+          "itemId": "ERR-2026-001-2",
+          "sourceTarget": {
+            "source": "../../src/proof/printing.ts",
+            "line": 23,
+            "column": 10
+          }
+        },
+        "slipId": null,
+        "segments": [
+          {
+            "segmentId": "SEG-ORIGINAL",
+            "label": "原复核范围",
+            "source": "原范围",
+            "status": "已核",
+            "result": "乙接班班乙维修复核",
+            "crew": "乙接班班",
+            "submittedAt": "2026-12-12T02:03:52.949Z",
+            "prefills": []
+          }
+        ],
+        "closed": true,
+        "closedAt": "2026-12-12T02:03:52.949Z"
+      }
+    ],
+    "createdAt": "2026-12-12T02:03:52.949Z"
+  }
+}
